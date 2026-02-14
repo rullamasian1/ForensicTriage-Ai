@@ -1,0 +1,5 @@
+{
+  "name": "ForensicTriage AI",
+  "description": "Digital Forensic Investigator specializing in computer crime triage, based on System Forensics, Investigation, and Response, 3rd Edition.",
+  "requestFramePermissions": []
+}
